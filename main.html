@@ -10,27 +10,65 @@
 <body>
     <!-- add table here -->
 
-	<table>
+	<table class="stats">
+  <thead>
+    <tr>
+      <th>Player</th>
+      <th>Games</th>
+      <th>Wins</th>
+      <th>Win rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Maya</td>
+      <td>20</td>
+      <td>15</td>
+      <td>75%</td>
+    </tr>
+    <tr>
+      <td>Leo</td>
+      <td>18</td>
+      <td>12</td>
+      <td>66.7%</td>
+    </tr>
+    <tr>
+      <td>Ari</td>
+      <td>16</td>
+      <td>10</td>
+      <td>62.5%</td>
+    </tr>
+  </tbody>
+</table>
 
-		<tr>
-			<td>name</td>
-			<td>sports</td>
-			<td>class</td>
-			<td>rollno</td>
-		</tr>
+<style>
+  .stats {
+    width: 100%;
+    max-width: 600px;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    text-align: left;
+  }
 
-		<tr>
-			<td>
-				nikhil
-			</td>
-			<td>cricket</td>
-			<td>
-				1
-			</td>
-			<td>11</td>
-		</tr>
-	</table>
+  .stats th,
+  .stats td {
+    border: 1px solid #cbd5e1;
+    padding: 12px 16px;
+  }
 
+  .stats thead {
+    background-color: #1e3a8a;
+    color: white;
+  }
+
+  .stats tbody tr:nth-child(even) {
+    background-color: #eff6ff;
+  }
+
+  .stats tbody tr:hover {
+    background-color: #dbeafe;
+  }
+</style>
         
 </body>
 </html>
